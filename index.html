@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigerian Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Nigerian Knowledge Quiz</h1>
+
+    <div id="start-screen">
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+        <div class="top-bar">
+            <p>Question <span id="question-number"></span>/10</p>
+            <p>Time Left: <span id="timer">30</span>s</p>
+            <p>Score: <span id="score">0</span></p>
+        </div>
+
+        <h2 id="question"></h2>
+
+        <div id="options"></div>
+    </div>
+
+    <div id="result-screen" class="hidden">
+        <h2>Quiz Completed!</h2>
+
+        <p>Your Score: <span id="final-score"></span></p>
+
+        <p>High Score: <span id="high-score"></span></p>
+
+        <button id="restart-btn">Restart Quiz</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
